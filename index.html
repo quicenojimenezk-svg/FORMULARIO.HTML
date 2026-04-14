@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <h1>Formulario de registro de clientes</h1>
+    <form action="index.php"></form> 
+    <label for="name">Nombre: </label>
+    <input type="text" id="Nombre" name="Nombre" required minlength="5" maxlength="30"
+     placeholder="Ingrese su nombre"> <br> <br>
+
+    <label for="apellido">Apellido: </label>
+    <input type="text" id="apellido" Apellido="apellido" required minlength="5" maxlength="30" placeholder="Ingrese su apellido"> <br> <br>
+
+    <label for="email">Correo: </label>
+    <input type="email" id="Correo" email="Correo" required minlength="5" maxlength="40" placeholder="Ingrese su correo"> <br> <br>
+
+    <label for="contraseña">Contraseña</label>
+    <input type="password" id="contraseña" contraseña="Contraseña" placeholder="Ingrese su contraseña"> <br> <br>
+
+    <fieldset>
+<legend>Genero: </legend>
+<input
+type="radio"
+id="Genero_masculino"
+name="genero"
+value="masculino"
+/>
+   
+    <label for="genero_masculino">Masculino</label>
+    <input 
+    type="radio"
+    id="genero_femenino"
+    name="genero"
+    value="Femenino"
+    />
+    
+    <label for="genero_femenino">Femenino</label>
+ </fieldset> 
+
+ <label for="fecha">Fecha de nacimiento: </label>
+    <input type="date" id="fecha" name="fecha"> <br> <br>
+
+    <label for="numero">Numero:</label> 
+    <input type="float" id="numero" name="numero" placeholder="Ingrese su numero"> <br> <br>
+
+    <label for="direccion">Direccion:</label>
+    <input type="text" id="direccion" name="direccion" placeholder="Ingrese su direccion"> <br> <br>
+
+    <h1>Selecciona un regimen</h1>
+    <label for="regimen">Regimen</label>
+    <select name="" id="regimen" name="regimen">
+        <option value="">---Selecciona una opcion---</option>
+        <option value="Simplificado">Regimen Simplificado</option>
+        <option value="comun">Regimen comun</option>
+        <option value="especial">Regimen especial</option>
+    </select>
+    <br> <br>
+
+    <fieldset>
+    <legend>Intereses:</legend>
+    <input 
+    type="checkbox"
+    id="intereses_tecnologia"
+    name="intereses"
+    value="tecnologia"
+    />
+
+    <label for="intereses_tecnologia">Tecnologia</label>
+    <input 
+    type="checkbox"
+    id="intereses_viajes"
+    name="intereses"
+    value="viajes"
+    />
+
+<label for="intereses_viajes">Viajes</label>
+    <input 
+    type="checkbox"
+    id="intereses_deportes"
+    name="intereses"
+    value="deportes"
+    />
+
+<label for="intereses_deportes">Deportes</label>
+    
+
+    
+ <br> <br>
+
+    <label for="comentarios">Comentarios:</label>
+    <textarea 
+    id="comentarios"
+    name="comentarios"
+    rows="6"
+    cols="60"
+    ></textarea>
+    <br> <br>
+
+
+    <button type="submit">Enviar</button>
+    <button type="submit">Limpiar</button>
+
+</fieldset>
+    </form>
+
+    
+</body>
+</html>
